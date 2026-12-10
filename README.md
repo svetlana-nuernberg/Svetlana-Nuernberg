@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+My Name is Svetlana
+I am currently located in Germany, but live and work in the US
+I am a Senior Product Manager. I work on AI products that save people time, add clarity to their day, and help them grow their business. 
+
+Connect with me on LinkedIn https://www.linkedin.com/in/svetlana-nuernberg-8359484/ 
+
+
 <!--
 **svetlana-nuernberg/Svetlana-Nuernberg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
