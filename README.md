@@ -1,6 +1,7 @@
 ## Hi there 👋
 
 Hi, I am Svetlana Nuernberg (Sveti) a Senior Product Leader, PhD. 
+
 I build AI products that save people time and help them do their best work.
 I came to AI through language. I hold a PhD in English Linguistics, and I taught computer science, linguistics and English at universities in Russia, Denmark and the United States. From there I moved into industry as a research engineer, building NLP components such as named-entity recognition, part-of-speech tagging and ontologies, and improving recommender systems. Then I moved into product management.
 
