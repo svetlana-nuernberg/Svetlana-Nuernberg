@@ -1,8 +1,7 @@
 ## Hi there 👋
 
-Hi, I am Svetlana Nuernberg (Sveti)
-Senior Product Leader, PhD. I build AI products that save people time and help them do their best work.
-
+Hi, I am Svetlana Nuernberg (Sveti) a Senior Product Leader, PhD. 
+I build AI products that save people time and help them do their best work.
 I came to AI through language. I hold a PhD in English Linguistics, and I taught computer science, linguistics and English at universities in Russia, Denmark and the United States. From there I moved into industry as a research engineer, building NLP components such as named-entity recognition, part-of-speech tagging and ontologies, and improving recommender systems. Then I moved into product management.
 
 Today I have 15+ years in technology, 12 of them in AI and 8 in product management. I am a Senior Product Manager for web, mobile and AI platforms at Keller Williams, where I work on real estate technology used by more than 160,000 people worldwide. Before that, I launched a 0→1 AI virtual travel agent at Elemental Cognition.
