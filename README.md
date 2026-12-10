@@ -6,7 +6,7 @@ I came to AI through language. I hold a PhD in English Linguistics, and I taught
 Today I have 15+ years in technology, 12 of them in AI and 8 in product management. I am a Senior Product Manager for web, mobile and AI platforms at Keller Williams, where I work on real estate technology used by more than 160,000 people worldwide. Before that, I launched a 0→1 AI virtual travel agent at Elemental Cognition.
 
 
-## What I care about
+### What I care about
 * Time back for the people who use the product. In my current role, workflow redesign, automation and AI-enabled tools cut agent time-on-task by about half. That is the kind of outcome I look for in every AI feature.
 
 * Knowing when AI is the wrong answer. I ask what a solution without AI would do before I ask which model to use.
