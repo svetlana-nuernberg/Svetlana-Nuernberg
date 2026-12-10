@@ -6,6 +6,8 @@ I am currently located in Germany, but live and work in the US
 
 I am a Senior Product Manager. I work on AI products that save people time, add clarity to their day, and help them grow their business. 
 
+I have a PhD in Linguistics and worked as a NLP engineer before becoming a product manager.
+
 Connect with me on LinkedIn https://www.linkedin.com/in/svetlana-nuernberg-8359484/ 
 
 
